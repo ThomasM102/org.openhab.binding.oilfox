@@ -35,7 +35,7 @@
 		<description>validation error</description>
 		<category>Error</category>
 		<tags>
-			<tag>Alarm</tag>
+			<point>Alarm</point>
 		</tags>
 		<state readOnly="true">
 			<options>
@@ -58,7 +58,8 @@
 		<description>current metering at</description>
 		<category>time</category>
 		<tags>
-			<tag>Timestamp</tag>
+			<point>Status</point>
+			<property>Timestamp</property>
 		</tags>
 
 		<state readOnly="true"/>
@@ -70,7 +71,8 @@
 		<description>next metering at</description>
 		<category>time</category>
 		<tags>
-			<tag>Timestamp</tag>
+			<point>Status</point>
+			<property>Timestamp</property>
 		</tags>
 
 		<state readOnly="true"/>
@@ -82,7 +84,8 @@
 		<description>days reach</description>
 		<category>time</category>
 		<tags>
-			<tag>Duration</tag>
+			<point>Calculation</point>
+			<property>Duration</property>
 		</tags>
 
 		<state readOnly="true" min="0" pattern="%.0f days"></state>
@@ -94,8 +97,8 @@
 		<description>battery level</description>
 		<category>Battery</category>
 		<tags>
-			<tag>Energy</tag>
-			<tag>Status</tag>
+			<point>Status</point>
+			<property>Energy</property>
 		</tags>
 		<state readOnly="true">
 			<options>
@@ -114,8 +117,8 @@
 		<description>fill level in percentage, 0 to 100</description>
 		<category>oh:sewerage</category>
 		<tags>
-			<tag>Measurement</tag>
-			<tag>Level</tag>
+			<point>Measurement</point>
+			<property>Level</property>
 		</tags>
 		<state readOnly="true" min="0" max="100" pattern="%.0f %%"></state>
 	</channel-type>
@@ -126,8 +129,8 @@
 		<description>fill level quantity</description>
 		<category>oh:oil</category>
 		<tags>
-			<tag>Measurement</tag>
-			<tag>Level</tag>
+			<point>Measurement</point>
+			<property>Level</property>
 		</tags>
 		<state readOnly="true"/>
 	</channel-type>
